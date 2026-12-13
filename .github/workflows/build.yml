@@ -541,6 +541,7 @@ jobs:
           CONFIG_NETFILTER_NETLINK_QUEUE=y
           CONFIG_NETFILTER_NETLINK_LOG=y
           CONFIG_NETFILTER_XT_TARGET_NFLOG=y
+          CONFIG_BINFMT_MISC=y
           EOF
 
           ########## 3b) Droidspaces memory limits (optional CONFIG_MEMCG) ##########
